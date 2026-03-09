@@ -1,0 +1,11 @@
+Country,Code,Product,Cost,Quantity
+South Africa,SKU001,Nike Air Force 1,1200,25
+South Africa,SKU002,Nike Air Max 90,1500,10
+USA,SKU003,Adidas Ultraboost,1800,5
+USA,SKU004,Adidas Stan Smith,1100,40
+Germany,SKU005,Puma RS-X,1300,15
+UK,SKU006,New Balance 574,1400,8
+China,SKU007,Li-Ning Furious Rider,1000,20
+Japan,SKU008,Asics Gel Kayano,1700,12
+France,SKU009,Veja V-10,1600,6
+Italy,SKU010,Fila Disruptor II,900,30
